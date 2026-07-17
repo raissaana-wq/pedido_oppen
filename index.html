@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido de Delivery</title>
+    <link rel="stylesheet" href="style.css">
+
+    <h1> Pedido de Delivery</h1>
+
+    <form>
+
+        <label for="nome">Nome do Cliente:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="endereco">Endereço para Entrega:</label>
+        <input type="text" id="endereco" name="endereco" required>
+
+        <label for="pedido">Produto Principal:</label>
+        <select id="pedido" name="pedido">
+            <option>Hambúrguer Artesanal</option>
+            <option>Pizza Grande</option>
+            <option>Combo de Frango</option>
+            <option>Açaí Completo</option>
+        </select>
+
+        <label for="quantidade">Quantidade:</label>
+        <input type="number" id="quantidade" name="quantidade" min="1" max="20">
+
+        <label for="entrega">Data da Entrega:</label>
+        <input type="date" id="entrega" name="entrega">
+
+        <label for="pagamento">Forma de Pagamento:</label>
+        <select id="pagamento" name="pagamento">
+            <option>Pix</option>
+            <option>Cartão de Crédito</option>
+            <option>Cartão de Débito</option>
+            <option>Dinheiro</option>
+        </select>
+
+        <label for="observacoes">Observações do Pedido:</label>
+        <textarea id="observacoes" name="observacoes" rows="4" placeholder="Ex.: Sem cebola, entregar no portão, etc."></textarea>
+
+        <div class="botoes">
+            <button type="submit" class="enviar">Enviar Pedido</button>
+            <button type="reset" class="limpar">Limpar Formulário</button>
+        </div>
+
+    </form>
+
+</body>
+</head>
